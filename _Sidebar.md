@@ -1,6 +1,6 @@
 **Wiki**
 
-*[Home](https://github.com/jaison25/My2Cent/wiki)
+* [Home](https://github.com/jaison25/My2Cent/wiki)
 
 **Vistas Arquitectonicas**
 
