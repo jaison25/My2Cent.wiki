@@ -1,1 +1,1 @@
-Este es nuestro modelos de datos
+Este es nuestro modelos de datos![Modelo de datos](file:///C:/Users/chesp/Documents/Poli/2020-1/Dev%20Web/Proyecto/Modelo%20de%20Datos.png)
