@@ -1,4 +1,4 @@
-* [Angular CLI version 9.1.0](https://github.com/angular/angular-cli) version 9.1.0
+* [Angular CLI version 9.1.0](https://github.com/angular/angular-cli)
 
 * [MySQL community GPL](https://dev.mysql.com/downloads/)
 
