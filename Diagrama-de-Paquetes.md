@@ -1,1 +1,1 @@
-![Diagrama de Paquetes_V1](https://github.com/jaison25/My2Cent/blob/master/Diagrama%20de%20Paquetes.png)
+![Diagrama de Paquetes_V1](https://github.com/jaison25/My2Cent/blob/master/Imagenes/Diagrama%20de%20Paquetes.png)
