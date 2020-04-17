@@ -1,1 +1,1 @@
-![](https://github.com/jaison25/My2Cent/blob/master/WhatsApp%20Image%202020-04-05%20at%203.10.45%20PM.jpeg)
+![](https://github.com/jaison25/My2Cent/blob/master/Imagenes/Imagen%202.jpeg)
