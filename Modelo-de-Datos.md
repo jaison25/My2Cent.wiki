@@ -1,1 +1,1 @@
-Este es nuestro modelos de datos![Modelo de datos](file:///C:/Users/chesp/Documents/Poli/2020-1/Dev%20Web/Proyecto/Modelo%20de%20Datos.png)
+Este es nuestro modelos de datos![Modelo de datos](https://github.com/jaison25/My2Cent/blob/master/Modelo%20de%20Datos.png)
