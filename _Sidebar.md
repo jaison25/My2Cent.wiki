@@ -4,7 +4,7 @@
 
 **Vistas Arquitectonicas**
 
-* [Modelo de Datos]()
-* [Diagrama de Paquetes]()
-* [Diagrama de Despliegue]()
-* [Diagrama de Componentes]()
+* [Modelo de Datos](https://github.com/jaison25/My2Cent/wiki/Modelo-de-Datos)
+* [Diagrama de Paquetes](https://github.com/jaison25/My2Cent/wiki/Diagrama-de-Paquetes)
+* [Diagrama de Despliegue](https://github.com/jaison25/My2Cent/wiki/Diagrama-de-Paquetes)
+* [Diagrama de Componentes](https://github.com/jaison25/My2Cent/wiki/Diagrama-de-Componentes)
