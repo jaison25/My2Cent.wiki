@@ -1,1 +1,1 @@
-![Modelo de Datos_V1](https://github.com/jaison25/My2Cent/blob/master/Imagenes/Modelo%20de%20Datos.png)
+![Modelo de Datos_V1](https://github.com/jaison25/My2Cent/blob/master/Imagenes/Modelo%20de%20Datos_V2.png)
